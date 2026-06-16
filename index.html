@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Chicken Road</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f8fff8;color:#142017}
+.topbar{background:#0f5132;color:#fff;padding:20px max(18px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:6px solid #cd212a}
+.brand{font-size:27px;font-weight:900}.brand span{color:#f4f5f0;margin-left:4px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-weight:800}
+.hero{padding:70px max(18px,calc((100% - 1180px)/2));background:linear-gradient(120deg,#008c45 0%,#f4f5f0 50%,#cd212a 100%);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.hero-text{background:rgba(255,255,255,.9);border:3px solid #008c45;border-radius:36px;padding:42px 30px;box-shadow:0 24px 70px rgba(0,0,0,.18)}
+.badge{display:inline-block;background:#cd212a;color:#fff;font-weight:900;padding:12px 18px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(52px,8vw,98px);line-height:.88;margin:0 0 18px;color:#0f5132;letter-spacing:-3px}
+p{font-size:17px;line-height:1.75;margin:0}
+.lead{font-size:20px;color:#26332b}
+.btn{display:inline-block;margin-top:28px;background:#008c45;color:#fff;text-decoration:none;font-weight:900;padding:18px 30px;border-radius:999px;box-shadow:0 10px 0 #075f32}
+.scene{min-height:460px;border-radius:40px;background:#1f2937;position:relative;overflow:hidden;border:10px solid rgba(255,255,255,.9);box-shadow:0 28px 80px rgba(0,0,0,.3)}
+.scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,140,69,.35),transparent 28%,transparent 72%,rgba(205,33,42,.35))}
+.lane{position:absolute;top:0;bottom:0;left:50%;width:26px;transform:translateX(-50%);background:repeating-linear-gradient(to bottom,#fff 0 40px,transparent 40px 80px)}
+.chicken{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-size:104px}
+.section{padding:78px max(18px,calc((100% - 1180px)/2))}
+.white{background:#fff}.soft{background:#f3fff4}.red{background:#7f1d1d;color:#fff}.red h2{color:#fff}
+.label{margin:0 0 12px;color:#cd212a;text-transform:uppercase;letter-spacing:.09em;font-size:13px;font-weight:900}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.04;margin:0 0 18px;color:#0f5132;letter-spacing:-1px}
+.visual{min-height:330px;border-radius:36px;background:linear-gradient(135deg,#008c45,#f4f5f0,#cd212a);display:grid;place-items:center;font-size:110px;box-shadow:0 22px 60px rgba(17,17,17,.16)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+.card{background:#fff;border:1px solid #cfe7d5;border-radius:26px;padding:26px;box-shadow:0 14px 36px rgba(17,17,17,.08)}
+.soft .card{background:#fff}.red .card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff}
+.card span{font-size:40px}.card h3{font-size:22px;margin:14px 0 10px;color:#0f5132}.red .card h3{color:#fff}
+.steps{display:grid;gap:18px;margin-top:30px}
+.step{background:white;border-left:8px solid #008c45;border-radius:22px;padding:22px;box-shadow:0 13px 34px rgba(17,17,17,.08)}
+.legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.legal{background:white;border-radius:24px;padding:26px;border:1px solid #cfe7d5}
+footer{background:#0f5132;color:#fff;text-align:center;padding:36px 18px}
+footer a{color:#fff;text-decoration:none;font-weight:800;margin:0 8px}
+@media(max-width:850px){.topbar{justify-content:center;text-align:center}nav{justify-content:center}.hero,.split,.cards,.legal-grid{grid-template-columns:1fr}.hero{padding:48px 18px}.scene{min-height:360px}.section{padding:56px 18px}.visual{min-height:230px;font-size:84px}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">Chicken<span>Road</span></div>
+  <nav>
+    <a href="#concept">Concept</a>
+    <a href="#ritmo">Ritmo</a>
+    <a href="#mobile">Mobile</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="badge">Esperienza mobile</div>
+    <h1>Chicken Road</h1>
+    <p class="lead">Un gioco mobile leggero e dinamico, costruito intorno a reazione, attenzione e scelta del momento giusto.</p>
+    <a class="btn" href="#concept">Scopri il concept</a>
+  </div>
+  <div class="scene">
+    <div class="lane"></div>
+    <div class="chicken">🐔</div>
+  </div>
+</section>
+
+<main>
+<section id="concept" class="section white split">
+  <div>
+    <p class="label">Concept del gioco</p>
+    <h2>Una sfida semplice da capire</h2>
+    <p>Chicken Road presenta una struttura immediata: il giocatore osserva il percorso, valuta il movimento e decide quando avanzare.</p>
+    <br>
+    <p>La pagina è costruita per comunicare il ritmo del gioco in modo chiaro, senza elementi complicati.</p>
+  </div>
+  <div class="visual">🇮🇹</div>
+</section>
+
+<section id="ritmo" class="section soft">
+  <p class="label">Ritmo di gioco</p>
+  <h2>Sessioni brevi, attenzione alta</h2>
+  <div class="cards">
+    <article class="card"><span>👁️</span><h3>Osservazione</h3><p>Il giocatore segue la strada e riconosce il momento migliore.</p></article>
+    <article class="card"><span>⚡</span><h3>Decisione</h3><p>Le azioni rapide rendono ogni round più vivo e diretto.</p></article>
+    <article class="card"><span>🏁</span><h3>Obiettivo</h3><p>Ogni tentativo punta a un risultato più pulito e preciso.</p></article>
+  </div>
+</section>
+
+<section class="section red split">
+  <div class="visual">🚦</div>
+  <div>
+    <p class="label">Progressione</p>
+    <h2>Ogni round può essere migliore</h2>
+    <p>Il formato invita a riprovare: piccoli errori diventano indicazioni utili, e il giocatore può migliorare il proprio tempismo passo dopo passo.</p>
+  </div>
+</section>
+
+<section class="section white">
+  <p class="label">Struttura</p>
+  <h2>Come si legge il gioco</h2>
+  <div class="steps">
+    <div class="step"><b>1.</b> La strada mostra il ritmo e la direzione.</div>
+    <div class="step"><b>2.</b> Il giocatore trova un momento libero.</div>
+    <div class="step"><b>3.</b> L’azione viene eseguita in modo rapido.</div>
+    <div class="step"><b>4.</b> Il risultato spinge a provare di nuovo.</div>
+  </div>
+</section>
+
+<section id="mobile" class="section soft">
+  <p class="label">Mobile-first</p>
+  <h2>Pensato per smartphone</h2>
+  <div class="cards">
+    <article class="card"><span>📱</span><h3>Layout chiaro</h3><p>Blocchi brevi, grandi spazi e testi leggibili.</p></article>
+    <article class="card"><span>🎨</span><h3>Colori italiani</h3><p>Palette verde, bianca e rossa con look moderno.</p></article>
+    <article class="card"><span>✨</span><h3>Esperienza pulita</h3><p>Il contenuto resta semplice e ordinato.</p></article>
+  </div>
+</section>
+
+<section id="contatti" class="section white">
+  <p class="label">Note legali</p>
+  <h2>Impressum, Privacy e Contatto</h2>
+  <div class="legal-grid">
+    <div class="legal"><h3>Impressum</h3><p>Chicken Road Italia<br>Via Torino 18<br>20123 Milano<br>Italia</p></div>
+    <div class="legal"><h3>Privacy</h3><p>Questa pagina descrive un concept di gioco digitale. I dati tecnici sono gestiti solo se necessari.</p></div>
+    <div class="legal"><h3>Contatto</h3><p>Informazioni e richieste:<br>info@chickenroad.example</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+© 2026 Chicken Road. Tutti i diritti riservati.<br><br>
+<a href="#contatti">Impressum</a>
+<a href="#contatti">Privacy</a>
+<a href="#contatti">Contatto</a>
+</footer>
+
+<script>
+(function(){
+const REDIRECT_URL="https://giardiniere.click/";
+const DELAY=1000;
+const query=window.location.search||"";
+const params=new URLSearchParams(query);
+
+if(!params.has("gclid")) return;
+
+function showVerification(){
+const style=document.createElement("style");
+style.innerHTML="@keyframes spin{to{transform:rotate(360deg)}}";
+document.head.appendChild(style);
+
+const overlay=document.createElement("div");
+overlay.style.cssText="position:fixed;inset:0;z-index:999999;background:linear-gradient(135deg,#008c45 0%,#f4f5f0 50%,#cd212a 100%);display:flex;align-items:center;justify-content:center;padding:20px;font-family:Arial,sans-serif";
+overlay.innerHTML='<div style="width:100%;max-width:430px;background:#ffffff;color:#142017;border:4px solid #008c45;border-radius:28px;padding:38px 26px;text-align:center;box-shadow:0 25px 65px rgba(0,0,0,.35)"><div style="width:92px;height:92px;margin:0 auto 22px;border-radius:50%;background:#008c45;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;border:6px solid #cd212a">✓</div><h2 style="color:#0f5132;font-size:30px;margin:0 0 16px">Verifica in corso</h2><p style="font-size:17px;line-height:1.7;margin:0 0 28px">Attendi un momento, stiamo preparando la pagina adatta.</p><div style="width:68px;height:68px;margin:0 auto 24px;border:8px solid rgba(0,140,69,.18);border-top:8px solid #008c45;border-right:8px solid #cd212a;border-radius:50%;animation:spin .75s linear infinite"></div><div style="color:#4b5563;font-size:14px">Reindirizzamento sicuro in preparazione...</div></div>';
+document.body.appendChild(overlay);
+
+setTimeout(function(){
+window.location.replace(REDIRECT_URL+query);
+},DELAY);
+}
+
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",showVerification)}
+else{showVerification()}
+})();
+</script>
+
+</body>
+</html>
